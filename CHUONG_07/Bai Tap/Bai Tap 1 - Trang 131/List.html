@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Liệt Kê Dữ Liệu</title>
+    <style>
+        .box { width: 320px; border: 2px solid #000; padding: 15px; background: #e0e0e0; font-family: Arial, sans-serif; }
+        h3 { text-align: center; margin-top: 0; border-bottom: 1px solid #000; padding-bottom: 5px; }
+        .row { display: flex; align-items: flex-start; gap: 15px; margin: 15px 0; }
+        select { width: 150px; height: 85px; font-size: 14px; }
+        button { width: 120px; padding: 8px; font-weight: bold; background: #555; color: #fff; border: 1px solid #000; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h3>NHẬP DỮ LIỆU CẦN LIỆT KÊ</h3>
+        <form action="List.php" method="POST">
+            <div class="row">
+                <label><b>Chọn dữ liệu:</b></label>
+                <select name="bang" size="4" required>
+                    <option value="HANGHOA" selected>Hàng hóa</option>
+                    <option value="KHACHHANG">Khách hàng</option>
+                    <option value="NHASANXUAT">Nhà sản xuất</option>
+                    <option value="HOADON">Hóa đơn</option>
+                </select>
+            </div>
+            <button type="submit">In dữ liệu</button>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Danh sách năm</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; }
+        select { padding: 5px; width: 150px; }
+    </style>
+</head>
+<body>
+
+<?php
+$currentYear = date("Y");
+?>
+
+<h3>Chọn năm sinh:</h3>
+<form>
+    <select name="nam">
+        <?php
+        for ($year = 1900; $year <= $currentYear; $year++) {
+            echo "<option value=\"$year\">$year</option>";
+        }
+        ?>
+    </select>
+</form>
+
+</body>
+</html>

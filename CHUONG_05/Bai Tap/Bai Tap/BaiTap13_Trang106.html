@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Xử lý mảng một chiều</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; }
+        .box { width: 450px; padding: 20px; border: 1px solid #333; background: #f9f9f9; }
+        .form-group { margin-bottom: 12px; }
+    </style>
+</head>
+<body>
+<?php include('xu_ly_bai13.php'); ?>
+<div class="box">
+    <h3>XỬ LÝ MẢNG MỘT CHIỀU</h3>
+    <form action="BaiTap13_Trang105.php" method="post"></form>
+        <div class="form-group">
+            <label>Nhập mảng (cách nhau bởi dấu phẩy):</label><br>
+            <input type="text" name="mang" value="<?php echo isset($_POST['mang']) ? htmlspecialchars($_POST['mang']) : ''; ?>" style="width: 100%; padding: 5px;" required>
+        </div>
+        <div class="form-group">
+            <label>Chọn chức năng:</label><br>
+            <select name="hanhdong" style="width: 100%; padding: 5px;">
+                <option value="max">a. Tìm số lớn nhất</option>
+                <option value="min">b. Tìm số nhỏ nhất</option>
+                <option value="chinhphuong">c. Tìm các số chính phương</option>
+                <option value="chan">d. In ra các số chẵn</option>
+                <option value="le">e. In ra các số lẻ</option>
+                <option value="sapxep">f. Sắp xếp tăng dần</option>
+            </select>
+        </div>
+        <button type="submit" style="padding: 6px 15px;">Thực hiện</button>
+    </form>
+    <hr>
+    <div><strong>Kết quả:</strong> <?php echo $ketqua; ?></div>
+</div>
+</body>
+</html>

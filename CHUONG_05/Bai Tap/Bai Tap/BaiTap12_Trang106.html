@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Hiển thị danh sách màu</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; }
+        ul { list-style-type: none; padding: 0; }
+        li { padding: 5px 0; font-size: 18px; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<h3>DANH SÁCH MÀU SẮC</h3>
+<ul>
+    <?php
+    $color = ['black', 'blue', 'green', 'red', 'brown', 'magenta', 'orange', 'purple'];
+    foreach ($color as $c) {
+        // Hiển thị chữ có màu sắc tương ứng với tên màu
+        echo "<li style=\"color: $c;\">$c</li>";
+    }
+    ?>
+</ul>
+
+</body>
+</html>

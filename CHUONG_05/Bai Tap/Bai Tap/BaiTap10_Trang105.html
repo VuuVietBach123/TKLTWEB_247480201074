@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Xử lý mảng số nguyên</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; }
+        .box { width: 450px; padding: 20px; border: 1px solid #333; background: #f9f9f9; }
+        .form-group { margin-bottom: 10px; }
+        label { display: inline-block; width: 160px; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<?php
+// Gọi file xử lý hoặc viết trực tiếp logic ở đây
+include('xu_ly_bai10.php');
+?>
+
+<div class="box">
+    <h3>XỬ LÝ MẢNG SỐ NGUYÊN</h3>
+    <form action="BaiTap10_Trang105.php" method="post"></form>
+        <div class="form-group">
+            <label>Nhập mảng (cách nhau dấu phẩy):</label>
+            <input type="text" name="mang" value="<?php echo isset($_POST['mang']) ? htmlspecialchars($_POST['mang']) : ''; ?>" required style="width: 250px;">
+        </div>
+        <div class="form-group">
+            <input type="submit" value="Thực hiện">
+        </div>
+        <hr>
+        <div class="form-group">
+            <label>a. Xuất mảng:</label> <span><?php echo $ketqua_xuat; ?></span>
+        </div>
+        <div class="form-group">
+            <label>c. Tổng số chẵn:</label> <span><?php echo $tong_chan; ?></span>
+        </div>
+        <div class="form-group">
+            <label>d. Tổng số lẻ:</label> <span><?php echo $tong_le; ?></span>
+        </div>
+        <div class="form-group">
+            <label>e. Max / Min:</label> <span><?php echo ($max !== "") ? "$max / $min" : ""; ?></span>
+        </div>
+        <div class="form-group">
+            <label>f. Mảng đảo ngược:</label> <span><?php echo !empty($mang_dao) ? implode(", ", $mang_dao) : ""; ?></span>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>

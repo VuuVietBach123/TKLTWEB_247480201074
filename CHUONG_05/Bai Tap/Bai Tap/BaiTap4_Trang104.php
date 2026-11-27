@@ -14,15 +14,21 @@ if(isset($_POST["Tru"]))
     echo " $x - $y = $kq";
 }
 
-if(isset($_POST["Cong"]))
+if(isset($_POST["Nhan"]))
 {
-    $kq = $x + $y;
-    echo " $x + $y = $kq";
+    $kq = $x * $y;
+    echo " $x * $y = $kq";
 }
 
-if(isset($_POST["Cong"]))
+if(isset($_POST["Chia"]))
 {
-    $kq = $x + $y;
-    echo " $x + $y = $kq";
+    $kq = $x / $y;
+    echo " $x / $y = $kq";
+}
+
+if(isset($_POST["Mod"]))
+{
+    $kg = $x % $y;
+    echo "$x % $y = $kq";
 }
 ?>

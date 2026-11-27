@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bảng cửu chương</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        .table-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .col {
+            border: 1px solid #ccc;
+            padding: 10px;
+            background: #fdfdfd;
+        }
+    </style>
+</head>
+<body>
+
+<h3>BẢNG CỬU CHƯƠNG</h3>
+<div class="table-container">
+    <?php
+    for ($i = 1; $i <= 10; $i++) {
+        echo "<div class='col'>";
+        for ($j = 1; $j <= 10; $j++) {
+            $tich = $i * $j;
+            echo "$i &times; $j = $tich<br>";
+        }
+        echo "</div>";
+    }
+    ?>
+</div>
+
+</body>
+</html>
